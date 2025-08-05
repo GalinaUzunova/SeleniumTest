@@ -1,0 +1,6 @@
+*.js
+*.log
+.vs
+.net
+.m2
+.nuget
